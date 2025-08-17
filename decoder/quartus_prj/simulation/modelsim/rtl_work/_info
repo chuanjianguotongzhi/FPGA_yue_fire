@@ -1,0 +1,59 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dJ:/fpga/decoder/quartus_prj/simulation/modelsim
+vdecoder
+Z1 !s110 1755167361
+!i10b 1
+!s100 14eHD4M=TB5bo_7M1FPHc2
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I>5:bVY>e?ma><b]4lDMVV2
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1755165116
+8J:/fpga/decoder/rtl/decoder.v
+FJ:/fpga/decoder/rtl/decoder.v
+!i122 0
+L0 1 42
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1755167361.000000
+!s107 J:/fpga/decoder/rtl/decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+J:/fpga/decoder/rtl|J:/fpga/decoder/rtl/decoder.v|
+!i113 1
+Z6 o-vlog01compat -work work
+!s92 -vlog01compat -work work +incdir+J:/fpga/decoder/rtl
+Z7 tCvgOpt 0
+vtb_decoder
+R1
+!i10b 1
+!s100 jU_V[k[mf?NESAoAPNV7g0
+R2
+IbVSK7mziOD`1zCi1eO`AX0
+R3
+R0
+w1755167346
+8J:/fpga/decoder/quartus_prj/../sim/tb_decoder.v
+FJ:/fpga/decoder/quartus_prj/../sim/tb_decoder.v
+!i122 1
+L0 4 39
+R4
+r1
+!s85 0
+31
+R5
+!s107 J:/fpga/decoder/quartus_prj/../sim/tb_decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+J:/fpga/decoder/quartus_prj/../sim|J:/fpga/decoder/quartus_prj/../sim/tb_decoder.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+J:/fpga/decoder/quartus_prj/../sim
+R7

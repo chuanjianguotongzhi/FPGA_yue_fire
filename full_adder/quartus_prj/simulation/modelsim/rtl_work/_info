@@ -1,0 +1,83 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dJ:/fpga/full_adder/quartus_prj/simulation/modelsim
+vfull_adder
+Z1 !s110 1755439791
+!i10b 1
+!s100 Qc6cNzY7Eb4?RCfGmh8E<1
+Z2 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IfNOYdFYAWT2S4;dKeC`?51
+Z3 VDg1SIo80bB@j0V0VzS_@n1
+R0
+w1755438367
+8J:/fpga/full_adder/rtl/full_adder.v
+FJ:/fpga/full_adder/rtl/full_adder.v
+!i122 1
+L0 1 39
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1755439790.000000
+!s107 J:/fpga/full_adder/rtl/full_adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+J:/fpga/full_adder/rtl|J:/fpga/full_adder/rtl/full_adder.v|
+!i113 1
+Z6 o-vlog01compat -work work
+Z7 !s92 -vlog01compat -work work +incdir+J:/fpga/full_adder/rtl
+Z8 tCvgOpt 0
+vhalf_adder
+!s110 1755439790
+!i10b 1
+!s100 kgSQg[oe9327PCQ[Tz8Fe2
+R2
+If?Ni^dDMV7YKAhzD6IaAb1
+R3
+R0
+w1755176371
+8J:/fpga/full_adder/rtl/half_adder.v
+FJ:/fpga/full_adder/rtl/half_adder.v
+!i122 0
+L0 1 14
+R4
+r1
+!s85 0
+31
+R5
+!s107 J:/fpga/full_adder/rtl/half_adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+J:/fpga/full_adder/rtl|J:/fpga/full_adder/rtl/half_adder.v|
+!i113 1
+R6
+R7
+R8
+vtb_full_adder
+R1
+!i10b 1
+!s100 [?3eK0[O<dS;3ShGmG8da0
+R2
+IT>9l3ZoRQdh>ch9bLTBkU1
+R3
+R0
+w1755439773
+8J:/fpga/full_adder/quartus_prj/../sim/tb_full_adder.v
+FJ:/fpga/full_adder/quartus_prj/../sim/tb_full_adder.v
+!i122 2
+L0 4 37
+R4
+r1
+!s85 0
+31
+!s108 1755439791.000000
+!s107 J:/fpga/full_adder/quartus_prj/../sim/tb_full_adder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+J:/fpga/full_adder/quartus_prj/../sim|J:/fpga/full_adder/quartus_prj/../sim/tb_full_adder.v|
+!i113 1
+R6
+!s92 -vlog01compat -work work +incdir+J:/fpga/full_adder/quartus_prj/../sim
+R8
